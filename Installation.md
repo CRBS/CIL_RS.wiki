@@ -82,3 +82,25 @@ $cil_config_file = "/var/www/cil_service_config.json"; // Or your own path
 * Enable php_curl
 * Enable php_pdo_pgsql
 * Set memory_limit = 1024M
+
+
+### Restart the Apache HTTP server
+service httpd restart
+
+### Basic testing
+Open a web browser and try to load http://YOUR_HOST:YOUR_PORT/rest/projects
+
+It should prompt for the user name and password.
+
+### PHP Unit testing
+Download the PHP unit test toolkit at https://phpunit.de/
+
+cd CIL_RS/CIL_RS/test 
+
+Edit TestService.php and set $elasticsearchHost to your testing server.
+
+RUN:
+```
+phpunit-6.1.4.phar TestService.php
+```
+
