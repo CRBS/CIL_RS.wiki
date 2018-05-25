@@ -19,6 +19,12 @@ mv CIL_RS/CIL_RS /var/www/html
   "cil_pgsql_db":"host=YOUR_HOST port=5432 dbname=YOUR_DB_NAME user=YOUR_USER_NAME password=YOUR_PWD",
   "cil_unit_tester":"cil:YOUR_KEY_STRING",
   "elasticsearch_host_stage":"http://YOUR_STAGING_ELASTICSEARCH_HOST:9200",
-  "elasticsearch_host_prod":"http://YOUR_STAGING_ELASTICSEARCH_HOST:9200"
+  "elasticsearch_host_prod":"http://YOUR_PRODUCTION_ELASTICSEARCH_HOST:9200"
 }
+```
+
+### Edit config.php
+* Edit application/config/config.php 
+```
+$cil_config_file = "/var/www/cil_service_config.json"; //Or your own path
 ```
