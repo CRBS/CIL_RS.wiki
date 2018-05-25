@@ -77,3 +77,8 @@ $cil_config_file = "/var/www/cil_service_config.json"; // Or your own path
 </Directory>
 ```
 
+### Configure the PHP settings
+* Edit php.ini
+* Enable php_curl
+* Enable php_pdo_pgsql
+* Set memory_limit = 1024M
