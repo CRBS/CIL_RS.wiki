@@ -5,7 +5,9 @@ mv CIL_RS/CIL_RS /var/www/html
 
 
 ### Create a configuration JSON file
-* Create a file called cil_service_config under /var/www or anywhere else outside of Apache root directory
+* Create a file called cil_service_config.json under /var/www or anywhere else outside of Apache root directory. 
+* Make sure that Apache has the permission to access cil_service_config.json
+* Your cil_service_config.json should look like the following:
 ```
 {
   "cil_service_users":[
