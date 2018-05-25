@@ -28,3 +28,52 @@ mv CIL_RS/CIL_RS /var/www/html
 ```
 $cil_config_file = "/var/www/cil_service_config.json"; //Or your own path
 ```
+
+### Edit rest.php
+* Edit application/config/rest.php
+```
+$cil_config_file = "/var/www/cil_service_config.json"; // Or your own path
+```
+
+### Configure the Apache configuration file
+* Edit httpd.conf
+* Enable mod_rewrite
+* Your directory block should have the following:
+```
+<Directory "YOUR_HTTP_ROOT_DIRECTORY">
+    #
+    # Possible values for the Options directive are "None", "All",
+    # or any combination of:
+    #   Indexes Includes FollowSymLinks SymLinksifOwnerMatch ExecCGI MultiViews
+    #
+    # Note that "MultiViews" must be named *explicitly* --- "Options All"
+    # doesn't give it to you.
+    #
+    # The Options directive is both complicated and important.  Please see
+    # http://httpd.apache.org/docs/2.4/mod/core.html#options
+    # for more information.
+    #
+    Options Indexes FollowSymLinks
+
+    #
+    # AllowOverride controls what directives may be placed in .htaccess files.
+    # It can be "All", "None", or any combination of the keywords:
+    #   AllowOverride FileInfo AuthConfig Limit
+    #
+    AllowOverride None
+
+    #
+    # Controls who can get stuff from this server.
+    #
+    Require all granted
+    
+    RewriteEngine On
+    RewriteBase /
+    RewriteCond $1 ^(application|system|private|logs)
+    RewriteRule ^(.*)$ index.php/access_denied/$1 [PT,L]
+    RewriteCond $1 ^(index\.php|index\.html|robots\.txt|favicon\.ico|public|assets|css|js|resources|Knowledge_Space_files|img|static|pic|pix|swf|assets|videos|template|old_cil|fonts|display_images|docs)
+    RewriteRule ^(.*)$ - [PT,L] 
+    RewriteRule ^(.*)$ index.php/$1 [PT,L] 
+</Directory>
+```
+
