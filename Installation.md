@@ -3,6 +3,7 @@ git clone https://github.com/slash-segmentation/CIL_RS.git
 
 mv CIL_RS/CIL_RS /var/www/html
 
+See [Elasticsearch Installation](https://github.com/slash-segmentation/CIL_RS/wiki/Elasticsearch_Installation)
 
 ### Create a configuration JSON file
 * Create a file called cil_service_config.json under /var/www or anywhere else outside of Apache root directory. 
