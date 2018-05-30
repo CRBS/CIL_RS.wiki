@@ -23,7 +23,7 @@ curl -XPUT http://localhost:9200/_snapshot/cil_es_backup -d '
 ```
 
 * Download https://cildata.crbs.ucsd.edu/cil_elasticsearch_backup/cil_es_backup.zip
-* Unzip and untar files to C:/elasticsearch/elasticsearch_backup
+* Unzip and untar files to C:/elasticsearch/elasticsearch_backup/cil_es_backup
 * Test the snapshot by checking http://localhost:9200/_snapshot/cil_es_backup/_all and you should see "cil_v1_0" snapshot
 * Restore snapshot:
 ```
