@@ -14,7 +14,8 @@ See [Elasticsearch Installation](https://github.com/slash-segmentation/CIL_RS/wi
   "cil_service_users":[
   	{
   	   "username":"cil",
-  	   "key":"YOUR_KEY_STRING"
+  	   "key":"YOUR_KEY_STRING",
+           "can_write":true
   	}
   ],
   "cil_pgsql_db":"host=YOUR_HOST port=5432 dbname=YOUR_DB_NAME user=YOUR_USER_NAME password=YOUR_PWD",
