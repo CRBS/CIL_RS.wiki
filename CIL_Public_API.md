@@ -26,10 +26,22 @@ If the field, CIL_CCDB.Data_type.Video is set to true, you should use the follow
 "https://cildata.crbs.ucsd.edu/media/videos/"
 
 Then you can combine the URL prefix with the CIL_CCDB.CIL.Image_files.File_path field as the following:
+```
 https://cildata.crbs.ucsd.edu/media/videos/{_id}/{CIL_CCDB.CIL.Image_files.File_path}
-
+```
 For example,
 https://cildata.crbs.ucsd.edu/media/videos/10725/10725.zip
+
+#### CIL Image Files
+If the field, CIL_CCDB.Data_type.Video is set to true, you should use the following URL prefix:
+"https://cildata.crbs.ucsd.edu/media/images/"
+
+Then you can combine the URL prefix with the CIL_CCDB.CIL.Image_files.File_path field as the following:
+```
+https://cildata.crbs.ucsd.edu/media/images/{_id}/{CIL_CCDB.CIL.Image_files.File_path}
+```
+For example,
+https://cildata.crbs.ucsd.edu/media/images/2/2.zip
 
 
 
