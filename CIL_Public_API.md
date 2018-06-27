@@ -9,3 +9,14 @@ Our REST services utilize the HTTP Basic Authentication. Please contact Willy Wo
 | /rest/data_mapping | GET | Retrieve the CIL data mapping in JSON |
 | /rest/public_documents/{_id} | GET | Retrieve a document based on the ID. For example, /rest/public_documents/CIL_2 |
 | /rest/public_documents?search=purkinje+cell&from=0&size=10 | GET | Search for the CIL documents by keywords. "from is the cursor pointing to the first record. "size" determines how many results returned. |
+
+
+### How to download our image data
+#### CCDB Data
+If the _id has a prefix, "CCDB_", this dataset belongs one of the legacy data from the Cell Centered Database. When you see any URL fields without the http or https prefix, you should use "https://cildata.crbs.ucsd.edu/ccdb/" as the prefix for the URL.
+
+#### CIL Data
+If the _id has a prefix, "CIL_", you can use the following display image URLs:
+* https://cildata.crbs.ucsd.edu/media/thumbnail_display/{_id}/{_id}_thumbnailx88.jpg
+* https://cildata.crbs.ucsd.edu/media/thumbnail_display/{_id}/{_id}_thumbnailx140.jpg
+ 
