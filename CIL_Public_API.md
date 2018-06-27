@@ -13,10 +13,13 @@ Our REST services utilize the HTTP Basic Authentication. Please contact Willy Wo
 
 ### How to download our image data
 #### CCDB Data
-If the {_id} has a prefix, "CCDB'_'", this dataset belongs one of the legacy data from the Cell Centered Database. When you see any URL fields without the http or https prefix, you should use "https://cildata.crbs.ucsd.edu/ccdb/" as the prefix for the URL.
+If the \_id has a prefix, "CCDB\_", this dataset belongs one of the legacy data from the Cell Centered Database. When you see any URL fields without the http or https prefix, you should use "https://cildata.crbs.ucsd.edu/ccdb/" as the prefix for the URL.
 
 #### CIL Data
-If the {_id} has a prefix, "CIL\_", you can use the following display image URLs:
+If the \_id has a prefix, "CIL\_", you can use the following display image URLs:
 * https://cildata.crbs.ucsd.edu/media/thumbnail_display/{_id}/{_id}_thumbnailx88.jpg
 * https://cildata.crbs.ucsd.edu/media/thumbnail_display/{_id}/{_id}_thumbnailx140.jpg
+* https://cildata.crbs.ucsd.edu/media/thumbnail_display/{_id}/{_id}_thumbnailx512.jpg
+
+
  
