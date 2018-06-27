@@ -16,10 +16,22 @@ Our REST services utilize the HTTP Basic Authentication. Please contact Willy Wo
 If the \_id has a prefix, "CCDB\_", this dataset belongs one of the legacy data from the Cell Centered Database. When you see any URL fields without the http or https prefix, you should use "https://cildata.crbs.ucsd.edu/ccdb/" as the prefix for the URL.
 
 #### CIL Data
-If the \_id has a prefix, "CIL\_", you can use the following display image URLs:
+If the \_id has a prefix, "CIL\_", you should use the following display image URLs:
 * https://cildata.crbs.ucsd.edu/media/thumbnail_display/{_id}/{_id}_thumbnailx88.jpg
 * https://cildata.crbs.ucsd.edu/media/thumbnail_display/{_id}/{_id}_thumbnailx140.jpg
 * https://cildata.crbs.ucsd.edu/media/thumbnail_display/{_id}/{_id}_thumbnailx512.jpg
+
+If the field, CIL_CCDB.Data_type.Video is set to true, you should the following URL prefix:
+"https://cildata.crbs.ucsd.edu/media/videos/"
+
+Then you can combine the URL prefix with the CIL_CCDB.CIL.Image_files.File_path field as the following:
+https://cildata.crbs.ucsd.edu/media/videos/{_id}/{CIL_CCDB.CIL.Image_files.File_path}
+
+For example,
+https://cildata.crbs.ucsd.edu/media/videos/10725/10725.zip
+
+
+
 
 
  
