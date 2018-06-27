@@ -22,7 +22,7 @@ If the \_id has a prefix, "CCDB\_", this dataset belongs one of the legacy data 
 
 #### CIL Display Images
 If the \_id has a prefix, "CIL\_", you should be able to use the following display image URLs:
-* "https://cildata.crbs.ucsd.edu/media/thumbnail_display/{_id}/{_id}_thumbnailx88.jpg"
+* '''https://cildata.crbs.ucsd.edu/media/thumbnail_display/{_id}/{_id}_thumbnailx88.jpg'''
 * https://cildata.crbs.ucsd.edu/media/thumbnail_display/{_id}/{_id}_thumbnailx140.jpg
 * https://cildata.crbs.ucsd.edu/media/thumbnail_display/{_id}/{_id}_thumbnailx512.jpg
 
