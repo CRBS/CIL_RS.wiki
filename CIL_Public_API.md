@@ -21,6 +21,7 @@ If the \_id has a prefix, "CIL\_", you should use the following display image UR
 * https://cildata.crbs.ucsd.edu/media/thumbnail_display/{_id}/{_id}_thumbnailx140.jpg
 * https://cildata.crbs.ucsd.edu/media/thumbnail_display/{_id}/{_id}_thumbnailx512.jpg
 
+#### CIL Video Files
 If the field, CIL_CCDB.Data_type.Video is set to true, you should the following URL prefix:
 "https://cildata.crbs.ucsd.edu/media/videos/"
 
