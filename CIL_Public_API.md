@@ -11,15 +11,23 @@ Our REST services utilize the HTTP Basic Authentication. Please contact Willy Wo
 | /rest/public_documents?search=purkinje+cell&from=0&size=10 | GET | Search for the CIL documents by keywords. "from is the cursor pointing to the first record. "size" determines how many results returned. |
 
 
-### How to locate our images
-#### CCDB Data
-If the \_id has a prefix, "CCDB\_", this dataset belongs one of the legacy data from the Cell Centered Database. When you see any URL fields without the http or https prefix, you should use "https://cildata.crbs.ucsd.edu/ccdb/" as the prefix for the URL.
+### How to locate our display images
+#### CCDB Display Images
+If the \_id has a prefix, "CCDB\_", this dataset belongs one of the legacy data from the Cell Centered Database. You should detect whether the following fields exist:
+
+* CIL_CCDB.CCDB.Recon_Display_image.URL
+* CIL_CCDB.CCDB.Image2d.Image2D_Display_image.URL
+* CIL_CCDB.CCDB.Segmentation.Seg_Display_image.URL
+
 
 #### CIL Display Images
-If the \_id has a prefix, "CIL\_", you should use the following display image URLs:
+If the \_id has a prefix, "CIL\_", you should be able to use the following display image URLs:
 * https://cildata.crbs.ucsd.edu/media/thumbnail_display/{_id}/{_id}_thumbnailx88.jpg
 * https://cildata.crbs.ucsd.edu/media/thumbnail_display/{_id}/{_id}_thumbnailx140.jpg
 * https://cildata.crbs.ucsd.edu/media/thumbnail_display/{_id}/{_id}_thumbnailx512.jpg
+
+#### CIL URL
+In both cases, the CIL URL would be http://cellimagelibrary.org/images/{\_id}
 
 
 
