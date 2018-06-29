@@ -30,7 +30,7 @@ https://cildata.crbs.ucsd.edu/media/thumbnail_display/{_id}/{_id}_thumbnailx512.
 #### CIL URL
 In both cases, the CIL URL would be 
 ```
-http://cellimagelibrary.org/images/{\_id}
+http://cellimagelibrary.org/images/{_id}
 ```
 
 
