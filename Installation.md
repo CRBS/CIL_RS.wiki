@@ -3,7 +3,7 @@ git clone https://github.com/CRBS/CIL_RS.git
 
 mv CIL_RS/CIL_RS /var/www/html
 
-See [Elasticsearch Installation][Elasticsearch_Installation]
+See [Elasticsearch Installation](Elasticsearch_Installation)
 
 ### Create a configuration JSON file
 * Create a file called cil_service_config.json under /var/www or anywhere else outside of Apache root directory. 
