@@ -25,6 +25,33 @@ See [Elasticsearch Installation](Elasticsearch_Installation)
 }
 ```
 
+### Postgres DB Scripts
+```
+CREATE DATABASE cil_statistics
+```
+
+```
+CREATE SEQUENCE general_sequence
+  INCREMENT 1
+  MINVALUE 1
+  MAXVALUE 9223372036854775807
+  START 1
+  CACHE 1;
+```
+
+```
+CREATE TABLE cil_download_statistics
+(
+  id bigint NOT NULL,
+  ip_address text,
+  image_id text,
+  url text,
+  size bigint,
+  download_time timestamp without time zone,
+  CONSTRAINT cil_download_statistics_pk PRIMARY KEY (id)
+)
+```
+
 ### Edit config.php
 * Edit application/config/config.php 
 ```
