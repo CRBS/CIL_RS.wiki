@@ -13,7 +13,7 @@ Our REST services utilize the HTTP Basic Authentication. Please contact Willy Wo
 
 ### How to locate our display images
 #### CCDB Display Images
-If the \_id has a prefix, "CCDB\_", this dataset belongs one of the legacy data from the Cell Centered Database. You should detect whether the following fields exist:
+If the \_id has a prefix, "CCDB\_", this dataset belongs to one of the legacy datasets from the Cell Centered Database. You should detect whether the following fields exist:
 
 * CIL_CCDB.CCDB.Recon_Display_image.URL
 * CIL_CCDB.CCDB.Image2d.Image2D_Display_image.URL
