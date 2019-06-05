@@ -28,6 +28,17 @@ https://cildata.crbs.ucsd.edu/media/thumbnail_display/{_id}/{_id}_thumbnailx88.j
 https://cildata.crbs.ucsd.edu/media/thumbnail_display/{_id}/{_id}_thumbnailx140.jpg
 https://cildata.crbs.ucsd.edu/media/thumbnail_display/{_id}/{_id}_thumbnailx512.jpg
 ```
+
+#### CIL Animation files
+Based the JSON content, if Data_type->Video is equal to true, then you can download the MP4 files at 
+
+https://cildata.crbs.ucsd.edu/media/videos/{_id}/{_id}_web.mp4
+
+For example:
+```
+https://cildata.crbs.ucsd.edu/media/videos/50512/50512_web.mp4
+```
+
 #### CIL URL
 In both cases, the CIL URL would be 
 ```
