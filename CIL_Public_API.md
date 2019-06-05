@@ -38,6 +38,15 @@ For example:
 ```
 https://cildata.crbs.ucsd.edu/media/videos/50512/50512_web.mp4
 ```
+Also, you can download the full resolution video file at
+https://cildata.crbs.ucsd.edu/media/videos/{_id}/{_id}.zip
+
+
+For example:
+```
+https://cildata.crbs.ucsd.edu/media/videos/50512/50512.zip
+```
+
 
 #### CIL URL
 In both cases, the CIL URL would be 
