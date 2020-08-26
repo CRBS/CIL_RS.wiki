@@ -9,7 +9,7 @@ Our REST services utilize the HTTP Basic Authentication. Please contact Willy Wo
 | /rest/data_mapping | GET | Retrieve the CIL data mapping |
 | /rest/public_documents/{_id} | GET | Retrieve a document based on the ID. For example, /rest/public_documents/CIL_2 |
 | /rest/public_documents?search=purkinje+cell&from=0&size=10 | GET | Search the CIL by keywords. "from" is the cursor pointing to the first record. "size" determines how many results should be returned. |
-| /rest/public_ids?from=0&lastModified=1557524987&size=10 | GET | Retrieve all public IDs with the timestamp less than the input parameter,  lastModified in second. |
+| /rest/public_ids?from=0&lastModified=1557524987&size=10 | GET | Retrieve all public IDs with the timestamp greater than the input parameter,  lastModified in second. |
 
 
 ### How to locate our display images
