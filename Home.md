@@ -8,4 +8,4 @@
 
 [Installation](Installation)
 
-[How to download CHOC dataset] (Download_CHOC_dataset)
+[How to download CHOC dataset](Download_CHOC_dataset)
