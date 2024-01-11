@@ -1,3 +1,8 @@
+The dataset consists of 951 tissue section scans taken from 167 H&E-stained whole slides from 18 pediatric inflammatory bowel disease patients. 
+
+https://www.choc.org/
+
+### Sample PHP code to download the entire CHOC dataset
 ```
 <?php
 
